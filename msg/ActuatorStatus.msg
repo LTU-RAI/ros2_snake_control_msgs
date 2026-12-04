@@ -15,7 +15,7 @@ int8 NONE = 13
 
 int32 id
 int32 type
-int32 side
-float64 pos # position in mm
+int32 motor_position
+float64 displacement # position in mm or degrees
 float64 speed # speed in RPM
 float64 load # load in Nm

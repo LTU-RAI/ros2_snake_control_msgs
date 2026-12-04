@@ -1,3 +1,3 @@
-# speed in percent
+# speed in RPM
 float64 speed
 int32 id
