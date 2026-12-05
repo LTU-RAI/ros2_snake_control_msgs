@@ -19,7 +19,6 @@ find_package(geometry_msgs REQUIRED)
 set(msg_files
   "msg/MotorControlSpeed.msg"
   "msg/ActuatorStatus.msg"
-  "msg/MotorPositions.msg"
   "msg/ActuatorStatusArray.msg"
   "msg/ControlSpeedArray.msg"
   "msg/ModuleInertialMeasurement.msg"
