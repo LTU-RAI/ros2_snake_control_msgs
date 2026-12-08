@@ -7,7 +7,9 @@ enum motorType {
     PUSHER_BPM = 2,
     PUSHER_DPM = 3,
     AUGER_PIPE = 7,
-    DRILL = 4
+    DRILL = 4,
+    STEERING = 5,
+    NOTYPE = 6
 };
 
 enum motorPos {

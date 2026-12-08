@@ -19,13 +19,13 @@ find_package(geometry_msgs REQUIRED)
 set(msg_files
   "msg/MotorControlSpeed.msg"
   "msg/ActuatorStatus.msg"
-  "msg/MotorPositions.msg"
   "msg/ActuatorStatusArray.msg"
   "msg/ControlSpeedArray.msg"
   "msg/ModuleInertialMeasurement.msg"
   "msg/ModuleInertialMeasurementArray.msg"
   "msg/ForceSensor.msg"
   "msg/ForceSensorArray.msg"
+  "srv/TrajectoryTracking.srv"
   DEPENDENCIES geometry_msgs
 )
 
